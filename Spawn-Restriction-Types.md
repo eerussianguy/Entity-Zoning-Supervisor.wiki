@@ -75,7 +75,19 @@ The `type` field defines the registered id of the restriction type. The other pa
 `ez_supervisor:biome_tag`: Returns true if the biome at the position matches the given biome tag.
 * `tag`: The biome tag's string id
 
-*Special Types*
-These are `minecraft:mob`, `minecraft:monster`, and `minecraft:animal`. These return true by first checking if the entity class is an instance of `Mob`, `Animal`, and `Monster`, and then checking the default spawn conditions for those. Useful for mimicking vanilla spawn conditions yourself if you desire.
+**Special Types**
 
-*Modded Types*
+These are `minecraft:mob`, `minecraft:monster`, and `minecraft:animal`. These return true by first checking if the entity class is an instance of `Mob`, `Animal`, and `Monster`, and then checking the default spawn conditions for those. Useful for mimicking vanilla spawn conditions yourself for specific mobs that are subclasses of those vanilla classes.
+
+**Modded Types**
+
+*TerraFirmaCraft*
+
+`tfc:climate`: Returns true if the climate placement passes. This is TFC's [Climate Placement](https://terrafirmacraft.github.io/Documentation/1.18.x/worldgen/decorators/#climate) JSON.
+* `climate`: The climate placement JSON Object.
+
+`tfc:season`: Returns true if the current season is the one specified. Can be `spring`, `summer`, `fall`, or `winter`.
+* `season`: The string name of the season.
+
+
+
