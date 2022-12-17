@@ -2,6 +2,7 @@ The spawn_restriction.json restricts the spawns of certain entities. It is repre
 
 * `entity`: The entity registry name. Cannot be a list.
 * `predicates`: An array of [Spawn Restriction Types](https://github.com/eerussianguy/Entity-Zoning-Supervisor/wiki/Spawn-Restriction-Types)
+* `overwrite_mod_predicate`: A boolean. If not specified, defaults to false. If true, the game will not check a mod's internal spawn conditions, which by default EZS does not overwrite. This is useful if a mod's spawn restrictions have checks that are unexpected (ie, limiting the check to only plains or something like that).
 
 Example spawn_restriction.json:
 ```
