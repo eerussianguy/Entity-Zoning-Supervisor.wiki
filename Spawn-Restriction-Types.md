@@ -87,7 +87,7 @@ These are `minecraft:mob`, `minecraft:monster`, and `minecraft:animal`. These re
 * `climate`: The climate placement JSON Object.
 
 `tfc:season`: Returns true if the current season is the one specified. Can be `spring`, `summer`, `fall`, or `winter`.
-* `season`: The string name of the season.
+* `season`: Either the string name of the season you want the mob to spawn in, or an array (ex. `["summer", "fall"]`) of seasons you want the mob to spawn in.
 
 
 
