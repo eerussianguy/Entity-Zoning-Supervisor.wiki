@@ -9,6 +9,7 @@ Example spawn_restriction.json:
 [
 	{
 		"entity": "minecraft:squid",
+                "overwrite_mod_predicate": true,
 		"predicates": [
 			{
 				"type": "ez_supervisor:distance_below_sea_level",
