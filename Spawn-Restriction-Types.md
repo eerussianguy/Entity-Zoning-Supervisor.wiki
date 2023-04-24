@@ -70,7 +70,7 @@ The `type` field defines the registered id of the restriction type. The other pa
 * `type`: The mob spawn type.
 
 `ez_supervisor:rule_set`: Returns true if all the spawn restriction types in the given rule set return true.
-* `type`: The string name of the rule set.
+* `rule`: The string name of the rule set.
 
 `ez_supervisor:biome_tag`: Returns true if the biome at the position matches the given biome tag.
 * `tag`: The biome tag's string id
