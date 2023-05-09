@@ -54,7 +54,8 @@ The `type` field defines the registered id of the restriction type. The other pa
 `ez_supervisor:mod_loaded`: Returns true if the given mod is loaded.
 * `mod_id`: The string mod id of the mod.
 
-`ez_supervisor:slime_chunk`: Returns true if the mob is in a slime chunk. Note: in vanilla, slimes have more spawning requirements to use their slime chunk behavior, including y-level. This predicate only checks if the entire chunk (as in vertical column) is a slime chunk.
+`ez_supervisor:slime_chunk`: Returns true if the mob is in a slime chunk, by default. 1 in 10 chunks are slime chunks by default, so the value of the rarity is by default 10. However, this is a great way to restrict mobs from spawning too close! Setting the rarity to a high value means that most chunks will never spawn that mob.
+* `rarity`: The rarity of the mob being able to spawn, in 1 / N chunks.
 
 `ez_supervisor:height_filter`: Returns true if the mob's y-level is in range.
 * `min`: The minimum y level. If not included, not checked.
@@ -67,13 +68,22 @@ The `type` field defines the registered id of the restriction type. The other pa
 `ez_supervisor:random`: Returns true if the given random chance passes. Note: A mob being denied spawning in a non-deterministic way (such as randomness) may not actually lead to the mob being more rare, as vanilla attempts to spawn mobs up to a certain amount, and will always be trying to spawn mobs.
 
 `ez_supervisor:spawn_type`: Returns true if the mob spawns for the given reason. Can be `natural`, `chunk_generation`, `spawner`, `structure`, `breeding`, `mob_summoned`, `jockey`, `event`, `conversion`, `reinforcement`, `triggered`, `bucket`, `spawn_egg`, `command`, `dispenser`, `patrol`.
-* `type`: The mob spawn type.
+* `reason`: The mob spawn reason.
 
 `ez_supervisor:rule_set`: Returns true if all the spawn restriction types in the given rule set return true.
 * `rule`: The string name of the rule set.
 
 `ez_supervisor:biome_tag`: Returns true if the biome at the position matches the given biome tag.
 * `tag`: The biome tag's string id
+
+`ez_supervisor:or`: Returns true if any predicates on the list return true.
+* `predicates`: A list of spawn predicates. Note: this is the same format as the global spawn_restrictions file!
+
+`ez_supervisor:and`: Returns true if all of the predicates on the list return true. This is not really useful, since all predicates are and'd, but it is provided for completeness.
+* `predicates`: A list of spawn predicates. Note: this is the same format as the global spawn_restrictions file!
+
+`ez_supervisor:copy`: Returns true if the provided entity's spawn_restriction value passes. Useful for minimizing duplicated work. NOTE: This only works for entities that are restricted via EZS already, and only for those restrictions! It does not work for arbitrary mobs!
+* `entity`: The registry name of the entity, eg. `minecraft:pig`.
 
 **Special Types**
 
