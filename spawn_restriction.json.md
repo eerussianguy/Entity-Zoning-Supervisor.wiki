@@ -46,7 +46,7 @@ Example spawn_restriction.json:
 ]
 ```
 
-An example spawn_restriction.json that works for TFC:
+An example spawn_restriction.json that works for TFC (1.21+)
 ```
 [
 	{
