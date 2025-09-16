@@ -56,8 +56,7 @@ An example spawn_restriction.json that works for TFC:
 				"type": "tfc:climate",
 				"climate": {
 					"max_temperature": 15,
-					"max_rainfall": 150,
-					"min_forest": "normal"
+					"max_groundwater": 150
 				}
 			}
 		]
