@@ -96,6 +96,8 @@ These are `minecraft:mob`, `minecraft:monster`, and `minecraft:animal`. These re
 `tfc:climate`: Returns true if the climate placement passes. This is TFC's [Climate Placement](https://terrafirmacraft.github.io/Documentation/1.18.x/worldgen/decorators/#climate) JSON.
 * `climate`: The climate placement JSON Object.
 
+**NOTE** in 1.21.x TFC has changed their climate placement JSON format but the Documentation page has not been updated. The main change is that rainfall is now called `groundwater` so the rainfall fields are `min_groundwater` and `max_groundwater` and the forest type fields have been replaced with a single `forest_types` field which provides a list of forest types.
+
 `tfc:season`: Returns true if the current season is the one specified. Can be `spring`, `summer`, `fall`, or `winter`.
 * `season`: Either the string name of the season you want the mob to spawn in, or an array (ex. `["summer", "fall"]`) of seasons you want the mob to spawn in.
 
